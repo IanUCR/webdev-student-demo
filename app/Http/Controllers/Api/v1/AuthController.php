@@ -12,13 +12,13 @@ class AuthController
     public function register(Request $request): JsonResponse
     {
         $data = $request->validate([
-            'userName' => ['required', 'string', 'max:255'],
+            'name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'email', 'max:255', 'unique:users,email'],
             'password' => ['required', 'string', 'min:8', 'confirmed'],
         ]);
 
         $user = User::create([
-            'userName' => $data['userName'],
+            'name' => $data['name'],
             'email' => $data['email'],
             'password' => $data['password'],
         ]);
@@ -31,7 +31,7 @@ class AuthController
             'token' => $token,
             'user' => [
                 'id' => $user->id,
-                'userName' => $user->userName,
+                'name' => $user->name,
                 'email' => $user->email,
                 'coin' => $user->coin,
             ],
@@ -61,7 +61,7 @@ class AuthController
             'token' => $token,
             'user' => [
                 'id' => $user->id,
-                'userName' => $user->userName,
+                'name' => $user->name,
                 'email' => $user->email,
                 'coin' => $user->coin,
             ],
