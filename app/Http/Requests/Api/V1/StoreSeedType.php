@@ -24,8 +24,8 @@ class StoreSeedType extends FormRequest
     {
         return [
             //
-            'typeOfSeed' => ['required', 'string', 'max:255','in:normal,special'],
-            'Care_per_level' => ['required', 'integer', 'min:1'],
+            'typeOfSeed' => ['required', 'string', 'max:255', 'in:normal,special'],
+            'care_per_level' => ['required', 'integer', 'min:1'],
             'haervest_reward_in_coins' => ['required', 'integer', 'min:1'],
 
         ];
