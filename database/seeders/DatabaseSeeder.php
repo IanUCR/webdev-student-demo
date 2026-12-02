@@ -20,12 +20,12 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $ian = User::factory()->create([
-            'userName' => 'ian',
+            'name' => 'ian',
             'email' => 'ian@example.com',
         ]);
 
         User::factory()->create([
-            'userName' => 'Ballentine',
+            'name' => 'Ballentine',
             'email' => 'Ballentine@example.com',
         ]);
 

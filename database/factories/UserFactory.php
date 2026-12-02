@@ -25,7 +25,7 @@ class UserFactory extends Factory
     public function definition(): array
     {
         return [
-            'userName' => fake()->unique()->userName(),
+            'name' => fake()->unique()->name(),
             'coin' => 0,
             'email' => fake()->unique()->safeEmail(),
             'email_verified_at' => now(),
